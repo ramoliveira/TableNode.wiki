@@ -1,7 +1,5 @@
 # TableNode Class's Atribute
 
-[Home](https://github.com/ramoliveira/TableNode/wiki)
-
 ## Atributes
 
 ### delegate
