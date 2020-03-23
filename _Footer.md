@@ -1,7 +1,7 @@
-### Other Pages
+## Pages
 
-[Home](https://github.com/ramoliveira/TableNode/wiki)
+* [Home](https://github.com/ramoliveira/TableNode/wiki)
 
-[TableNode Class's Atributes](https://github.com/ramoliveira/TableNode/wiki/TableNode-Class's-Atribute)
+* [TableNode Class's Atributes](https://github.com/ramoliveira/TableNode/wiki/TableNode-Class's-Atribute)
 
-[TableNode Class's Method](https://github.com/ramoliveira/TableNode/wiki/TableNode-Class's-Method)
+* [TableNode Class's Method](https://github.com/ramoliveira/TableNode/wiki/TableNode-Class's-Method)
