@@ -42,4 +42,4 @@ func setCellsPosition()
 ```
 
 This ruction sets the positions of the cells. It passes through the sections and rows, putting every cell where should be. It is dependent of `previousCellPosition` variable to work properly.
-
+***
