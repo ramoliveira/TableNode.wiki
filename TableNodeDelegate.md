@@ -1,6 +1,6 @@
 # TableNodeDelegate
 
-## Method
+## Methods
 
 ### set view
 
